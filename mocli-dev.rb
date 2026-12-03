@@ -2,7 +2,7 @@ class MocliDev < Formula
   desc "View your mogenius account in style from your CLI environment! [dev]"
   homepage "https://www.mogenius.com"
   
-  version "3.2.0-dev.127"
+  version "3.2.0-dev.128"
   license "MIT"
 
   test do
@@ -10,30 +10,30 @@ class MocliDev < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/mogenius/homebrew-mocli-dev/releases/download/v3.2.0-dev.127/mocli-dev-v3.2.0-dev.127-darwin-arm64.tar.gz"
-      sha256 "9978ae659edb22a19d359985ac29ee3774e71927d4a5a5fb2d117bac192aef4e"
+      url "https://github.com/mogenius/homebrew-mocli-dev/releases/download/v3.2.0-dev.128/mocli-dev-v3.2.0-dev.128-darwin-arm64.tar.gz"
+      sha256 "77530c1fc1d8880fffd635c6514249897c7669981c91455e9dcfd9a28f80861c"
     elsif Hardware::CPU.intel?
-      url "https://github.com/mogenius/homebrew-mocli-dev/releases/download/v3.2.0-dev.127/mocli-dev-v3.2.0-dev.127-darwin-amd64.tar.gz"
-      sha256 "9b241262586cd60f59e9039a61a016749858d744b16917e01d081d9d9b873a05"
+      url "https://github.com/mogenius/homebrew-mocli-dev/releases/download/v3.2.0-dev.128/mocli-dev-v3.2.0-dev.128-darwin-amd64.tar.gz"
+      sha256 "b6bdec9b82ae1ce0cf4e1d8d457b9557b7c4c1d5db862aab52a70ee75e977ab1"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/mogenius/homebrew-mocli-dev/releases/download/v3.2.0-dev.127/mocli-dev-v3.2.0-dev.127-linux-amd64.tar.gz"
-        sha256 "6148ddc648cc4d75c9045b9d273baceda6c93ffb000996dcfa27827c4867ba96"
+        url "https://github.com/mogenius/homebrew-mocli-dev/releases/download/v3.2.0-dev.128/mocli-dev-v3.2.0-dev.128-linux-amd64.tar.gz"
+        sha256 "8f40fd04b116b4e40bbdd59cadbdad3b39fd9db92c1233ff4db3ee04b17dab01"
       else
-        url "https://github.com/mogenius/homebrew-mocli-dev/releases/download/v3.2.0-dev.127/mocli-dev-v3.2.0-dev.127-linux-386.tar.gz"
-        sha256 "491e7efab437bce123aa05758d5c3636d1c50b6b683f4f040336ee2eb3c0f290"
+        url "https://github.com/mogenius/homebrew-mocli-dev/releases/download/v3.2.0-dev.128/mocli-dev-v3.2.0-dev.128-linux-386.tar.gz"
+        sha256 "b60e6b57db615a9d36db5d9831bc7cf8c558366bd0aa0cdb78fd4ae8f8ce4c6b"
       end
     elsif Hardware::CPU.arm?
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/mogenius/homebrew-mocli-dev/releases/download/v3.2.0-dev.127/mocli-dev-v3.2.0-dev.127-linux-arm64.tar.gz"
-        sha256 "2af043460ea901d8f57fe4cfd7a52f4b26db533a2a8ecb09376a82f8596dfcce"
+        url "https://github.com/mogenius/homebrew-mocli-dev/releases/download/v3.2.0-dev.128/mocli-dev-v3.2.0-dev.128-linux-arm64.tar.gz"
+        sha256 "d7279b32063ec95dadcbe95b0fdbe5b70004401ea7faf3fd582b185aea529876"
       else
-        url "https://github.com/mogenius/homebrew-mocli-dev/releases/download/v3.2.0-dev.127/mocli-dev-v3.2.0-dev.127-linux-arm.tar.gz"
-        sha256 "4665a1f93669a55dc318ac5731467ce49d0f35134760d7f690e6c3c7d448e74e"
+        url "https://github.com/mogenius/homebrew-mocli-dev/releases/download/v3.2.0-dev.128/mocli-dev-v3.2.0-dev.128-linux-arm.tar.gz"
+        sha256 "37e94c3cc968dd0869a909d8587db8dae9774b2628abf4d8ce7d875e137e549b"
       end
     end
   end
@@ -42,27 +42,27 @@ class MocliDev < Formula
   if OS.mac?
     if Hardware::CPU.arm?
       # Installation steps for macOS ARM64
-      bin.install "mocli-dev-v3.2.0-dev.127-darwin-arm64" => "mocli-dev"
+      bin.install "mocli-dev-v3.2.0-dev.128-darwin-arm64" => "mocli-dev"
     elsif Hardware::CPU.intel?
       # Installation steps for macOS AMD64
-      bin.install "mocli-dev-v3.2.0-dev.127-darwin-amd64" => "mocli-dev"
+      bin.install "mocli-dev-v3.2.0-dev.128-darwin-amd64" => "mocli-dev"
     end
   elsif OS.linux?
     if Hardware::CPU.intel?
       if Hardware::CPU.is_64_bit?
         # Installation steps for Linux AMD64
-        bin.install "mocli-dev-v3.2.0-dev.127-linux-amd64" => "mocli-dev"
+        bin.install "mocli-dev-v3.2.0-dev.128-linux-amd64" => "mocli-dev"
       else
         # Installation steps for Linux 386
-        bin.install "mocli-dev-v3.2.0-dev.127-linux-386" => "mocli-dev"
+        bin.install "mocli-dev-v3.2.0-dev.128-linux-386" => "mocli-dev"
       end
     elsif Hardware::CPU.arm?
       if Hardware::CPU.is_64_bit?
         # Installation steps for Linux ARM64
-        bin.install "mocli-dev-v3.2.0-dev.127-linux-arm64" => "mocli-dev"
+        bin.install "mocli-dev-v3.2.0-dev.128-linux-arm64" => "mocli-dev"
       else
         # Installation steps for Linux ARM
-        bin.install "mocli-dev-v3.2.0-dev.127-linux-arm" => "mocli-dev"
+        bin.install "mocli-dev-v3.2.0-dev.128-linux-arm" => "mocli-dev"
       end
     end
   end
