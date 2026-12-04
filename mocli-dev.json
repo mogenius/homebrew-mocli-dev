@@ -1,14 +1,14 @@
 {
-    "version": "3.2.0-dev.130",
+    "version": "3.2.0-dev.133",
     "license": "UNKNOWN",
     "homepage": "https://mocli.dev",
     "bin": "mocli.exe",
-    "pre_install": "Rename-Item \"$dir\\mocli-dev-v3.2.0-dev.130-windows-amd64\" mocli.exe",
+    "pre_install": "Rename-Item \"$dir\\mocli-dev-v3.2.0-dev.133-windows-amd64\" mocli.exe",
     "description": "mogenius cli!",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mogenius/homebrew-mocli-dev/releases/download/v3.2.0-dev.130/mocli-dev-v3.2.0-dev.130-windows-amd64",
-            "hash": "c6d9d44069efa747317a06b60f005e92393ee1e8c10bbdb3e061edffee90930f"
+            "url": "https://github.com/mogenius/homebrew-mocli-dev/releases/download/v3.2.0-dev.133/mocli-dev-v3.2.0-dev.133-windows-amd64",
+            "hash": "4251402363c4fa476cdbc308735b0a112ce6576be5e04c94374050e1ac1de508"
         }
     }
 }
