@@ -2,7 +2,7 @@ class MocliDev < Formula
   desc "View your mogenius account in style from your CLI environment! [dev]"
   homepage "https://www.mogenius.com"
   
-  version "4.1.0-dev.139"
+  version "4.1.0-dev.140"
   license "MIT"
 
   test do
@@ -10,30 +10,30 @@ class MocliDev < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/mogenius/homebrew-mocli-dev/releases/download/v4.1.0-dev.139/mocli-dev-v4.1.0-dev.139-darwin-arm64.tar.gz"
-      sha256 "1a9a3a6d9c2171119dc68d59826996df6ad52e633930a50d153c5d20977a8bc3"
+      url "https://github.com/mogenius/homebrew-mocli-dev/releases/download/v4.1.0-dev.140/mocli-dev-v4.1.0-dev.140-darwin-arm64.tar.gz"
+      sha256 "ae54d02dae58aea71278bd24983874521c9ccb16c633357c5eeae99b6850db73"
     elsif Hardware::CPU.intel?
-      url "https://github.com/mogenius/homebrew-mocli-dev/releases/download/v4.1.0-dev.139/mocli-dev-v4.1.0-dev.139-darwin-amd64.tar.gz"
-      sha256 "f146480977ed4ad4a32cc09cf14b62393b5c54654b2c8df523fa3513a0b0c840"
+      url "https://github.com/mogenius/homebrew-mocli-dev/releases/download/v4.1.0-dev.140/mocli-dev-v4.1.0-dev.140-darwin-amd64.tar.gz"
+      sha256 "fd43cced1fdb699c131e6c7ffb387947bd4f6d03ef605f53f8ed06f2981f844c"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/mogenius/homebrew-mocli-dev/releases/download/v4.1.0-dev.139/mocli-dev-v4.1.0-dev.139-linux-amd64.tar.gz"
-        sha256 "5f7056ff79803c30c87f53112c836fc948ae0f02741ae0c20fe1bfacb21f7d17"
+        url "https://github.com/mogenius/homebrew-mocli-dev/releases/download/v4.1.0-dev.140/mocli-dev-v4.1.0-dev.140-linux-amd64.tar.gz"
+        sha256 "83a11fc495c1280375865ab88ef792ba951dea83e35d33f533478726868dbf1c"
       else
-        url "https://github.com/mogenius/homebrew-mocli-dev/releases/download/v4.1.0-dev.139/mocli-dev-v4.1.0-dev.139-linux-386.tar.gz"
-        sha256 "957db320504935690e60ffbd7283db2c10d19ade0631de9fa6f37d1096c819ca"
+        url "https://github.com/mogenius/homebrew-mocli-dev/releases/download/v4.1.0-dev.140/mocli-dev-v4.1.0-dev.140-linux-386.tar.gz"
+        sha256 "1c6f670014c1897dd30c8a7066a2c19447f07545d00cf6c31b7e2623ea7a64e2"
       end
     elsif Hardware::CPU.arm?
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/mogenius/homebrew-mocli-dev/releases/download/v4.1.0-dev.139/mocli-dev-v4.1.0-dev.139-linux-arm64.tar.gz"
-        sha256 "061b261d0098df0df1b66a4e5b9b38ba723ad036aad573213cd421d50b0a4ee5"
+        url "https://github.com/mogenius/homebrew-mocli-dev/releases/download/v4.1.0-dev.140/mocli-dev-v4.1.0-dev.140-linux-arm64.tar.gz"
+        sha256 "5d7e8b695b87a9198287e329041681f07eab2f3c26c63bfdd76817c2a47899e5"
       else
-        url "https://github.com/mogenius/homebrew-mocli-dev/releases/download/v4.1.0-dev.139/mocli-dev-v4.1.0-dev.139-linux-arm.tar.gz"
-        sha256 "a9035a550df9b424ac0764cdb01c5f11a9f52aa7fbfed24aa83eac36056b8551"
+        url "https://github.com/mogenius/homebrew-mocli-dev/releases/download/v4.1.0-dev.140/mocli-dev-v4.1.0-dev.140-linux-arm.tar.gz"
+        sha256 "260847093074b9eb6b6e07dc67bb049d636f3cab3f96924303f0a4ac76ff25e1"
       end
     end
   end
@@ -42,27 +42,27 @@ class MocliDev < Formula
   if OS.mac?
     if Hardware::CPU.arm?
       # Installation steps for macOS ARM64
-      bin.install "mocli-dev-v4.1.0-dev.139-darwin-arm64" => "mocli-dev"
+      bin.install "mocli-dev-v4.1.0-dev.140-darwin-arm64" => "mocli-dev"
     elsif Hardware::CPU.intel?
       # Installation steps for macOS AMD64
-      bin.install "mocli-dev-v4.1.0-dev.139-darwin-amd64" => "mocli-dev"
+      bin.install "mocli-dev-v4.1.0-dev.140-darwin-amd64" => "mocli-dev"
     end
   elsif OS.linux?
     if Hardware::CPU.intel?
       if Hardware::CPU.is_64_bit?
         # Installation steps for Linux AMD64
-        bin.install "mocli-dev-v4.1.0-dev.139-linux-amd64" => "mocli-dev"
+        bin.install "mocli-dev-v4.1.0-dev.140-linux-amd64" => "mocli-dev"
       else
         # Installation steps for Linux 386
-        bin.install "mocli-dev-v4.1.0-dev.139-linux-386" => "mocli-dev"
+        bin.install "mocli-dev-v4.1.0-dev.140-linux-386" => "mocli-dev"
       end
     elsif Hardware::CPU.arm?
       if Hardware::CPU.is_64_bit?
         # Installation steps for Linux ARM64
-        bin.install "mocli-dev-v4.1.0-dev.139-linux-arm64" => "mocli-dev"
+        bin.install "mocli-dev-v4.1.0-dev.140-linux-arm64" => "mocli-dev"
       else
         # Installation steps for Linux ARM
-        bin.install "mocli-dev-v4.1.0-dev.139-linux-arm" => "mocli-dev"
+        bin.install "mocli-dev-v4.1.0-dev.140-linux-arm" => "mocli-dev"
       end
     end
   end
